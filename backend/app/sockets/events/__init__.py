@@ -1,0 +1,1 @@
+# Socket.io event handler modules — registered in Phase 3+

@@ -1,0 +1,1 @@
+# Auth utilities (JWT encoding/decoding, password hashing) — implemented in Phase 2

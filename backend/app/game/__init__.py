@@ -1,0 +1,1 @@
+# Core game engine (state machine, scoring, timers) — implemented in Phase 3/4
